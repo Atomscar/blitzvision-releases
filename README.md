@@ -1,1 +1,1 @@
-# blitzvision-releases
+# BlitzVision — релизы и OTA-обновления
